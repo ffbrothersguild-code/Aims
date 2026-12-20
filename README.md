@@ -1,0 +1,2 @@
+# Aims
+MY FIRST CHATTING APP
